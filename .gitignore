@@ -1,0 +1,17 @@
+# Java & Maven
+target/
+*.class
+*.jar
+
+# IDEs (IntelliJ / VS Code)
+.idea/
+*.iml
+.vscode/
+
+# Docker & LocalStack
+infra/localstack/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
